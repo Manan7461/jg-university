@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none">
+  <!-- Left hemisphere (gold) -->
+  <path d="M100 30 C80 30, 55 38, 42 55 C30 70, 28 88, 32 102 C36 118, 44 128, 52 136 C60 144, 68 150, 78 154 C88 158, 96 158, 100 158"
+    stroke="#F5A623" stroke-width="5" stroke-linecap="round" fill="none"/>
+  <!-- Left brain folds -->
+  <path d="M42 75 C36 78, 30 85, 34 95 C38 105, 48 108, 55 105"
+    stroke="#F5A623" stroke-width="5" stroke-linecap="round" fill="none"/>
+  <path d="M38 110 C32 115, 32 125, 40 130 C48 135, 58 132, 62 126"
+    stroke="#F5A623" stroke-width="5" stroke-linecap="round" fill="none"/>
+  <path d="M55 140 C50 148, 52 158, 62 162 C72 166, 82 160, 84 152"
+    stroke="#F5A623" stroke-width="5" stroke-linecap="round" fill="none"/>
+  <!-- Left circuit traces -->
+  <path d="M68 60 L58 60 L58 72" stroke="#F5A623" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+  <circle cx="58" cy="72" r="3.5" fill="#F5A623"/>
+  <path d="M72 85 L60 85 L60 95" stroke="#F5A623" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+  <circle cx="60" cy="95" r="3.5" fill="#F5A623"/>
+  <path d="M75 110 L62 110 L62 120" stroke="#F5A623" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+  <circle cx="62" cy="120" r="3.5" fill="#F5A623"/>
+  <path d="M80 135 L68 135 L68 145" stroke="#F5A623" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+  <circle cx="68" cy="145" r="3.5" fill="#F5A623"/>
+  <circle cx="48" cy="170" r="4" fill="#CC2200"/>
+
+  <!-- Right hemisphere (red) -->
+  <path d="M100 30 C120 30, 145 38, 158 55 C170 70, 172 88, 168 102 C164 118, 156 128, 148 136 C140 144, 132 150, 122 154 C112 158, 104 158, 100 158"
+    stroke="#CC2200" stroke-width="5" stroke-linecap="round" fill="none"/>
+  <!-- Right brain folds -->
+  <path d="M158 75 C164 78, 170 85, 166 95 C162 105, 152 108, 145 105"
+    stroke="#CC2200" stroke-width="5" stroke-linecap="round" fill="none"/>
+  <path d="M162 110 C168 115, 168 125, 160 130 C152 135, 142 132, 138 126"
+    stroke="#CC2200" stroke-width="5" stroke-linecap="round" fill="none"/>
+  <path d="M145 140 C150 148, 148 158, 138 162 C128 166, 118 160, 116 152"
+    stroke="#CC2200" stroke-width="5" stroke-linecap="round" fill="none"/>
+  <!-- Right circuit traces -->
+  <path d="M132 60 L142 60 L142 72" stroke="#CC2200" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+  <circle cx="142" cy="72" r="3.5" fill="#CC2200"/>
+  <path d="M128 85 L140 85 L140 95" stroke="#CC2200" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+  <circle cx="140" cy="95" r="3.5" fill="#CC2200"/>
+  <path d="M125 110 L138 110 L138 120" stroke="#CC2200" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+  <circle cx="138" cy="120" r="3.5" fill="#CC2200"/>
+  <path d="M120 135 L132 135 L132 145" stroke="#CC2200" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+  <circle cx="132" cy="145" r="3.5" fill="#CC2200"/>
+
+  <!-- Central spine (red) -->
+  <path d="M100 22 L100 155" stroke="#CC2200" stroke-width="5" stroke-linecap="round" fill="none"/>
+  <!-- Top dot -->
+  <circle cx="100" cy="22" r="4.5" fill="#CC2200"/>
+  <!-- Bottom loop -->
+  <path d="M100 155 C100 168, 112 175, 120 170 C128 165, 128 155, 120 150 C114 146, 108 148, 108 155"
+    stroke="#CC2200" stroke-width="5" stroke-linecap="round" fill="none"/>
+  <circle cx="120" cy="170" r="4" fill="#CC2200"/>
+</svg>
